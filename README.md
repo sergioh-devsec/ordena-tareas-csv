@@ -26,4 +26,12 @@ Admite un esquema concreto ES/EN, 200 tareas y 20 KB. Las fechas usan AAAA-MM-DD
 
 El archivo original no se modifica. No se recoge telemetría ni se envían datos. No publiques registros reales en incidencias. El próximo paso es ampliar formatos conservando las validaciones.
 
+## Del CSV al plan de la semana
+
+Con el resultado de la muestra, elige las tres tareas que vencen primero. Anota quién se encarga de cada una y qué resultado marcaría el trabajo como terminado. Si una tarea depende de un anticipo, apunta también el saldo pendiente.
+
+Puedes [probar una hoja gratis](https://cyberserch.com/muestras/negocio/?idioma=es&modo=oficina). Para llevar también gastos y cobros, [Ordena tu negocio · US$12](https://cyberserch.gumroad.com/l/ordena-tu-negocio?utm_source=github&utm_medium=referral&utm_campaign=cs_ordena-tareas-csv_es_plan) incluye un cuaderno semanal, hojas CSV y ejemplos. Es una descarga de pago independiente del programa.
+
+**English** · Start with the [free task sheet](https://cyberserch.com/muestras/negocio/index-en?idioma=en&modo=oficina). The [paid workbook](https://cyberserch.gumroad.com/l/ordena-tu-negocio?utm_source=github&utm_medium=referral&utm_campaign=cs_ordena-tareas-csv_en_plan) adds weekly planning, expenses and payment tracking. Check the file language on Gumroad before buying.
+
 — Serch · CyberSerchMX
